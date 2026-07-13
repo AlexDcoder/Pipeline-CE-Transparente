@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+venv/
+.venv/
+env/
+.env
+.env.local
+.env.*.local
+
+# UV
+uv.lock
+.uv/
+
+# Airflow
+airflow/
+logs/
+*.db
+*.sqlite
+airflow.cfg
+webserver_config.py
+.dag_processing
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+
+# Relatórios gerados
+reports/
+*.html
+*.pdf
+output/
+
+# MacOS
+.DS_Store
